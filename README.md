@@ -8,7 +8,7 @@ I showcase the applications and other projects I have created and developed on G
 Coming Soon
 
 ## Notes
-Please note that generative AI tools may have been used during the development process.
+Please note that generative AI tools (e.g., GPT, Gemini, Grok, Composer, etc.—not limited to these) may have been used during the development process.
 
 ## Inquiry
 For any inquiries, please send a direct message (DM) to me on X at @hiroton_ex.
